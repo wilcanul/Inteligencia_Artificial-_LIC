@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+google-genai
+python-dotenv
+httpx
+pypdf
+pandas
+openpyxl
+python-multipart
