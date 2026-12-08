@@ -1,9 +1,0 @@
-Esta es la carpeta donde se subirá todo respecto al proyecto final de Inteligencia Artificial, el proyecto del equipo se llama "Chocoyogo's IA"
-y trata sobre un chatbot que se usará como vendedor para un negocio de postres y antojos variados, el chatbot debe ser capaz de dar información,
-responder a preguntas ya creadas, mostrar imágenes de productos, enlistar precios y realizar pedidos personalizados, para que posteriormente, 
-el producto le sea entregado a la persona que ordena el postre.
-
-Se realiza un script para poder leer el archivo excel y traducirla a un Json, se quitaron las imágenes del excel original y se cambian los
-nombres por "imagen1...imagen9"
-
-Aquí se enlistará todo lo requerido para el chatbot.
