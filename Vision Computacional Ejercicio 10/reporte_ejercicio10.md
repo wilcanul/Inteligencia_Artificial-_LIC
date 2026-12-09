@@ -1,0 +1,10 @@
+#  Reporte — Ejercicio 10: Detección de objetos con YOLOv8
+
+### Comparación de clases detectadas
+Al momento de correr los datos originales descargados desde el repositorio sobre las imágenes de prueba que vienen incluidas en Ultralytics, el modelo yolov8n.pt ya puesto en el notebook, detectó en zidane.jpg un total de [3] cajas correspondientes a las clases person, o sea, detecto a 2 personas y a tie ([1]), en el ejemplo de bus.jpg, despues del entrenamiento de 3 épocas en coco128, detecto un total de [5] cajas de las clases bus ([1]) y person ([4]), cosa que es correcta, y al momento de evaluar mi propia foto de una salida con los camaradas (mi_foto.jpeg), el modelo fue capaz de encontrar [4] objetos pertenecientes a la clase person.
+
+### Objetos que no fueron detectados
+Dentro de mi imagen existian objetos o cosas que si deberian ser identificables como otra persona, un celular o telefono, que no recibieron ningun tipo de etiqueta, esto puede ocurrir debido a que quiza algo o algun objeto de la foto no pertenece dentro de la data que tiene el modelo para poder identificarlo, quiza igual el tamaño pueda jugar un papel importante del objeto en el encuadre, sin embargo habia una persona incluso apenas visible que si la pudo reconocer, o puede ser que su puntuación de coonfianza haya quedado por debajo del umbral (conf=0.25) de YOLO.
+
+### Comparación entre la predicción por CLI y model(...)
+Al momento de comparar las salidas sobre mi_foto.jpeg, las detecciones logran acertar o coincidir dentro de las clases principales como lo es en el caso de las personas, visto que en otros ejemplos si fue capaz de reconocer a la perfecci'on,  estas detecciones presentaron una pequenia variacion en los porcentajes de confianza o cajas respectivamente, esto puede ser ya que la celda CLI ejecuta los pesos base preentrenados originales de yolov8n.pt, mientras que por su parte la variable model utilizada en Python conserva en su  memoria los pesos actuales tras las 3 epocas de ajuste fino sobre el coco128.yaml
